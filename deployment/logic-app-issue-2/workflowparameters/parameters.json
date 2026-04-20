@@ -1,0 +1,12 @@
+{
+  "outlook-ConnectionRuntimeUrl": {
+    "type": "String",
+    "value": "@appsetting('outlook-ConnectionRuntimeUrl')"
+  },
+  "outlook-Authentication": {
+    "type": "Object",
+    "value": {
+      "type": "ManagedServiceIdentity"
+    }
+  }
+}

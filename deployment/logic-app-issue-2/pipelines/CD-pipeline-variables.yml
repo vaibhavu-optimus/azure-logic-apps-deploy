@@ -1,0 +1,24 @@
+# CD pipeline variables
+
+variables:
+
+  # Your Azure service connection
+  serviceConnectionName: ''
+
+  # Logic App deploy environment
+  logicAppEnvironment: 'dev'
+
+  # Subscription
+  subscriptionId: '8fd68313-6401-4bed-ac85-c28f9743fc8a'
+
+  # Resource Group location
+  resourceGroupLocation: 'centralindia'
+  
+  #  Logic App
+  logicAppName: 'logic-app-issue-2'
+
+  #  Logic App Resource Group
+  resourceGroupName: 'rg-metrovan'
+
+  # Project artifacts
+  logicAppCIArtifactName: 'logic-app-issue-2_publish_artifact_ci'

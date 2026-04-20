@@ -1,0 +1,9 @@
+# CI pipeline variables
+
+variables:
+
+  #  Logic App
+  logicAppName: 'logic-app-issue-2'
+
+  # Project artifacts
+  logicAppCIArtifactName: 'logic-app-issue-2_publish_artifact_ci'

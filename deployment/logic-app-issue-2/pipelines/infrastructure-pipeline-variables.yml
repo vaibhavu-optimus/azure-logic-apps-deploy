@@ -1,0 +1,30 @@
+# IaC variables
+
+variables:
+
+  # Your Azure service connection
+  serviceConnectionName: ''
+
+  # Logic App deploy environment
+  logicAppEnvironment: 'dev'
+
+  # Subscription
+  subscriptionId: '8fd68313-6401-4bed-ac85-c28f9743fc8a'
+
+  # Resource Group location
+  resourceGroupLocation: 'centralindia'
+
+  # Resource Group Name
+  resourceGroupName: 'rg-metrovan'
+
+  # Storage account name
+  storageAccountName: 'stalogicappissue2'
+
+  # App service plan
+  appServicePlanName: 'asplogicappissue2'
+
+  #  Logic App
+  logicAppName: 'logic-app-issue-2'
+
+  # Project artifacts
+  logicAppIaCArtifactName: 'logic-app-issue-2_publish_artifact_iac'

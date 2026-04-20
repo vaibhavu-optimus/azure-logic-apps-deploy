@@ -1,0 +1,22 @@
+{
+  "folders": [
+    {
+      "name": "logic-app-issue-2",
+      "path": "./logic-app-issue-2"
+    },
+    {
+      "name": "deployment",
+      "path": "deployment"
+    }
+  ],
+  "settings": {
+    "terminal.integrated.env.windows": {
+      "PATH": "C:\\Users\\vaibhav.uniyal\\.azurelogicapps\\dependencies\\DotNetSDK;${env:PATH}"
+    },
+    "omnisharp.dotNetCliPaths": [
+      "C:\\Users\\vaibhav.uniyal\\.azurelogicapps\\dependencies\\DotNetSDK"
+    ],
+    "debug.internalConsoleOptions": "neverOpen",
+    "azurite.location": "C:\\Users\\vaibhav.uniyal\\.azurelogicapps\\.azurite"
+  }
+}

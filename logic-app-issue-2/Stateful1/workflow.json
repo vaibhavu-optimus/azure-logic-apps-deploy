@@ -1,0 +1,34 @@
+{
+    "definition": {
+        "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+        "contentVersion": "1.0.0.0",
+        "actions": {
+            "Current_time": {
+                "type": "Expression",
+                "kind": "CurrentTime",
+                "inputs": {},
+                "runAfter": {}
+            }
+        },
+        "outputs": {},
+        "triggers": {
+            "When_an_HTTP_request_is_received": {
+                "type": "Request",
+                "kind": "Http",
+                "inputs": {
+                    "method": "GET"
+                }
+            }
+        },
+        "metadata": {
+            "IaCMetadata": {
+                "IaCGenerationDate": "2026-04-09T11:35:11.819Z",
+                "IaCWorkflowCorrelationId": "bfebadbd-b023-484f-b792-333d6cfe1dff",
+                "LogicAppsExtensionVersion": "5.230.15",
+                "LogicAppsPinnedBundle": false,
+                "LogicAppsCurrentBundleVersion": "1.160.21"
+            }
+        }
+    },
+    "kind": "Stateful"
+}
